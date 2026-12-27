@@ -289,6 +289,11 @@ function setCurrentLanguage(language) {
     }
   });
 
+  // Los textos legales en inglés están en legal/en/
+  document.querySelectorAll('.footer-legal nav a').forEach((a) => {
+    a.setAttribute('href', `legal/${currentLanguage === 'en' ? 'en/' : ''}${a.hash}`);
+  });
+
   // Update button text
   const languageToggle = document.getElementById("languageToggle");
   languageToggle.textContent = `🌐 ${currentLanguage.toUpperCase()}`;

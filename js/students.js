@@ -1,6 +1,6 @@
 // Sample student data
 const students = [
-  { name: "Gerardo Huizar", grade: "4ºC" },
+  { name: "Alumno de ejemplo", grade: "4ºC" },
   { name: "Alice Johnson", grade: "4ºC" },
   { name: "Bob Smith", grade: "4ºA" },
   { name: "Charlie Brown", grade: "4ºB" },

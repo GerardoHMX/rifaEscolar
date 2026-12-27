@@ -1081,3 +1081,21 @@ canvas {
     text-decoration: none;
     cursor: pointer;
 }
+
+/* Créditos y enlaces legales; abajo deja sitio al botón «Opinar» */
+.footer-legal {
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    padding-top: 10px;
+    font-size: 0.9rem;
+}
+
+.footer-legal p a {
+    text-decoration: underline;
+}
+
+@media (max-width: 1400px) {
+    #sticky-footer {
+        padding-bottom: 72px;
+    }
+}

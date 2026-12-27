@@ -1,5 +1,5 @@
 const tickets = {
-  '000': { numero:'000', estado: 'vendido', fecha: '01/11/2024', vendedor: 'Gerardo Huizar', comprador: 'Jonh Walker', telefono: '+52 875 42 45' , correo: 'jonh.walher@gmail.com' },
+  '000': { numero:'000', estado: 'vendido', fecha: '01/11/2024', vendedor: 'Alumno de ejemplo', comprador: 'Jonh Walker', telefono: '+52 875 42 45' , correo: 'jonh.walher@gmail.com' },
 };
 
 const grid = document.getElementById("grid");
